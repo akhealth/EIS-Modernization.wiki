@@ -8,7 +8,7 @@ With that said, Alaska envisions a transparent procurement process in which smal
 
 ## So, what does this mean for you?
 
-We intend this public GitHub repository to be the source of information as we move forward in our planning and implementation of this new vision.  We will do our best to keep this repo updated as decisions are made or if we need to pivot in our plans as we learn.  We also want to hear from the vendor community if you have any comments or questions - we will update this with specific instructions on how best to do that in the coming days.  We’ll do our best to respond to your questions as they arrive, but we also can’t guarantee we can answer every question. 
+We intend this public GitHub repository to be the source of information as we move forward in our planning and implementation of this new vision.  We will do our best to keep this repo updated as decisions are made or if we need to pivot in our plans as we learn.  [We also want to hear from the vendor community](https://github.com/18F/acq-alaska-dhss-modernization/issues) if you have any comments or questions - we will update this with specific instructions on how best to do that in the days ahead.  We’ll do our best to respond to your questions as they arrive, but we also can’t guarantee we can answer every question. 
 
 ## Thanks for your interest!
 We hope you’ll join us in this.  If you’re interested, please send an e-mail to our contracting officer, Jon Geselle, on [jon.geselle@alaska.gov](mailto:jon.geselle@alaska.gov).  Better yet, get engaged by [adding an issue](https://github.com/18F/acq-alaska-dhss-modernization/issues) in our GitHub repo. 
