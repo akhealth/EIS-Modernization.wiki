@@ -1,1 +1,11 @@
-Welcome to the acq-alaska-dhss-modernization wiki!
+## We’re glad you’re interested in our project!
+
+We’re developing a new way of working with the vendor community. We want to collaborate with vendors as a cross-functional product team, working on smaller modules, in the open, to iteratively improve the services we provide to Alaskans. That means we will _not_ be pursuing a stand-alone, multi-year, monolithic contract that would take a long time to compete, and a long time for the vendor team to deliver working functionality.
+
+This won’t be a panacea, and it will take us time to work through this new approach, but it will be a great experiment in trying a new way to incrementally build software that works for the vital users of the system.
+
+With that said, Alaska envisions a transparent procurement process in which smaller vendor teams compete for different modules as we define what’s needed to continue building the product.  Some of the work will be done concurrently by different vendors, through different contracts.  Some of the work will need to be done sequentially.  But *all of the work* will be done in the open, to ensure a smooth transition of well-documented code among the different vendors that are working to assist Alaska. We will be posting a roadmap in the coming days so anyone can take a look at the work ahead of us.  
+
+## So, what does this mean for you?
+
+We intend this public GitHub repository to be the source of information as we move forward in our planning and implementation of this new vision.  We will do our best to keep this repo updated as decisions are made or if we need to pivot in our plans as we learn.  We also want to hear from the vendor community if you have any comments or questions - we will update this with specific instructions on how best to do that in the coming days.  We’ll do our best to respond to your questions as they arrive, but we also can’t guarantee we can answer every question.  
