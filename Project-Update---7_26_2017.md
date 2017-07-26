@@ -1,4 +1,4 @@
-We are beginning to use this [Wiki](/wiki) to update interested vendors and anyone else tracking our ongoing progress. The Alaska team has been doing a lot of work to lay out the foundation for the first buys. The prototyping efforts underway are meant to expose things that vendors will encounter, and mitigate some of the risks associated with the legacy system. We're making progress, but it has taken us a bit longer than expected.
+We are beginning to use this [Wiki](https://github.com/18F/acq-alaska-dhss-modernization/wiki) to update interested vendors and anyone else tracking our ongoing progress. The Alaska team has been doing a lot of work to lay out the foundation for the first buys. The prototyping efforts underway are meant to expose things that vendors will encounter, and mitigate some of the risks associated with the legacy system. We're making progress, but it has taken us a bit longer than expected.
 
 Here are some areas that should be of interest:
 
