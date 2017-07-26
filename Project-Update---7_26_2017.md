@@ -8,7 +8,7 @@ Alaska's Department of Health and Human services has set up its own [GitHub orga
 
 [win-10-local-env](https://github.com/dhssalaska/Win10LocalEnv) uses [Packer](https://www.packer.io/) and [Vagrant](https://www.vagrantup.com/) to automate a Windows 10 VM for development. This should interest vendor firms that may not natively run Windows.
 
-[ProtoWebAPI](https://github.com/dhssalaska/ProtoWebApi) is a .NET Core app that interfaces with an internal Alaska API. However, it will only work if you are connected to Alaska's network via VPN.
+[ProtoWebAPI](https://github.com/dhssalaska/ProtoWebApi) is a [.NET Core](https://www.microsoft.com/net/core/platform) application that interfaces with an internal Alaska API. However, it will only work if you are connected to Alaska's network via VPN.
 
 We are also working on the draft Statement of Work and the Quality Assurance Plan. The SOW is currently included as a PR in this repo, and the QAP will be added soon. There are still some gaps that we hope to have answered as part of our prototyping efforts, but we think we've got a good start.
 
