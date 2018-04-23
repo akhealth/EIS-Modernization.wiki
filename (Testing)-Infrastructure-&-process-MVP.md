@@ -1,8 +1,11 @@
-# Infrastructure & Process MVP
-
 | Status | Start | End |
 | ------ | ----- | --- |
 | Complete | 2.28.17 | x.xx.xx |
+
+## Repositories
+
+- [DevSecOps MVP](https://github.com/AlaskaDHSS/DevSecOpsMvp)
+- [Prototype Web API](https://github.com/AlaskaDHSS/ProtoWebApi)
 
 ## Customer promises
 
@@ -22,6 +25,6 @@
 - Infrastructure (IT and Ops)
 - Software development (Product team and vendor
 
-## MEET
-- ABC 123
-- ABC 567
+## MEET alignment
+- TBD
+- TBD
