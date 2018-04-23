@@ -1,15 +1,14 @@
-# Infrastructure & process MVP
-**Status: Complete**
+# Infrastructure & Process MVP
 
-2.28.17 – x.xx.xx
+| Status | Start | End |
+| ------ | ----- | --- |
+| Complete | 2.28.17 | x.xx.xx |
 
 ## Customer promises
 
-| Customer promises |
-|-------------------|
-| Ability to continuously deploy code (DevOps) |
-| (missing) |
-| Vendors have an environment to work |
+- Ability to continuously deploy code (DevOps)
+- (missing)
+- Vendors have an environment to work
 
 ## Beneficiaries
 
