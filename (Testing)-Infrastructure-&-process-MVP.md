@@ -1,6 +1,6 @@
-INCREMENT 01
 # Infrastructure & process MVP
 **Status: Complete**
+
 2.28.17 – x.xx.xx
 
 ## Customer promises
