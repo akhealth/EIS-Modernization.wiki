@@ -5,9 +5,11 @@
 
 ## Customer promises
 
-- Ability to continuously deploy code (DevOps)
-- (missing)
-- Vendors have an environment to work
+| Customer promises |
+|-------------------|
+| Ability to continuously deploy code (DevOps) |
+| (missing) |
+| Vendors have an environment to work |
 
 ## Beneficiaries
 
