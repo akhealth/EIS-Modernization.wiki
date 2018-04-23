@@ -3,8 +3,6 @@ INCREMENT 01
 **Status: Complete**
 2.28.17 – x.xx.xx
 
-------
-
 ## Customer promises
 
 - Ability to continuously deploy code (DevOps)
