@@ -1,7 +1,6 @@
-[ROADMAP](https://github.com/AlaskaDHSS/EIS-Modernization/projects/1) > Increment: Infrastructure & process MVP
-
------ 
-Status: **Complete**  |  2.28.17 – x.xx.xx 
+[**Full Product Roadmap**](https://github.com/AlaskaDHSS/EIS-Modernization/projects/1) > Increment: Infrastructure & process MVP
+ 
+`Status: Complete`  `2.28.17 – x.xx.xx` 
 
 -----
 
